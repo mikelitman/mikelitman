@@ -13,8 +13,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *The Fashion Awards name photographer Gabriel Moses its 2026 Trailblazer* The Fashion Awards name photographer Gabriel Moses its 2026 Trailblazer. Gabriel Moses, the British-Nigerian photographer and filmmaker, is preparing to receive the Trailblazer Award at The Fashion Awards 2026.
-> → [The Pattern, No. 259 · 30 November 2026](https://thepattern.media/editions/2026-11-30.html)
+> *Ralph Lauren opens its first standalone Home store, in Milan* Ralph Lauren opens its first standalone Home store, in Milan. The house behind the polo shirt, Ralph Lauren, has opened its first standalone Home store anywhere in the world, on Milan's Via Spiga.
+> → [The Pattern, No. 260 · 1 December 2026](https://thepattern.media/editions/2026-12-01.html)
 <!-- PATTERN:END -->
 
 ---
@@ -104,5 +104,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 1 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 2 December 2026**
 <!-- STAMP:END -->
