@@ -13,8 +13,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *GameStop opens the Game Informer Vault to bidders on eBay* GameStop opens the Game Informer Vault to bidders on eBay.
-> → [The Pattern, No. 262 · 3 December 2026](https://thepattern.media/editions/2026-12-03.html)
+> *Chanel's Matthieu Blazy takes the Métiers d'art show to Rome* Chanel's Matthieu Blazy takes the Métiers d'art show to Rome. Rome hosted Chanel's annual Métiers d'art collection, a pre-fall 2027 show celebrating the house's savoir-faire.
+> → [The Pattern, No. 263 · 4 December 2026](https://thepattern.media/editions/2026-12-04.html)
 <!-- PATTERN:END -->
 
 ---
@@ -104,5 +104,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 4 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 5 December 2026**
 <!-- STAMP:END -->
