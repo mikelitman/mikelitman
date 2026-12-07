@@ -1,0 +1,27 @@
+name: Update contributions count
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch count and update README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(gh api graphql -f query='query{user(login:"mikelitman"){contributionsCollection{contributionCalendar{totalContributions}}}}' --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+          [ -n "$n" ] || exit 1
+          f=$(printf "%'d" "$n" 2>/dev/null || echo "$n")
+          f=$(python3 -c "print(f'{int($n):,}')")
+          sed -i -E "s#<!--contrib-->[0-9,]*<!--/contrib-->#<!--contrib-->${f}<!--/contrib-->#" README.md
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Update contributions count to ${f}"
+            git push
+          fi
