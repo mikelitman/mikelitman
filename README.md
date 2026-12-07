@@ -1,3 +1,5 @@
+![Mike's GitHub contributions](https://ghchart.rshah.org/2da44e/mikelitman)
+
 ![Mike Litman, non-coder who builds](assets/header.svg)
 
 # Hi, I'm Mike 👋
