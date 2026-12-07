@@ -1,3 +1,5 @@
+### 6,814 contributions in the last year
+
 ![Mike's GitHub contributions](https://ghchart.rshah.org/2da44e/mikelitman)
 
 ![Mike Litman, non-coder who builds](assets/header.svg)
