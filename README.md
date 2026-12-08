@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Chanel's Matthieu Blazy takes the Métiers d'art show to Rome | No. 263* Chanel's Matthieu Blazy takes the Métiers d'art show to Rome. Rome hosted Chanel's annual Métiers d'art collection, a pre-fall 2027 show celebrating the house's savoir-faire. Stories 1. Chanel shows Matthieu Blazy's pre-fall Métiers d'art collection in Rome 2. A game review calls Grand Theft Auto VI the great Florida movie. 3. Timothée Chalamet turned the Dune: Part Three premiere into a desert temple. 4. AI coding apps Replit and Emergent are adding Google Ads. 5. Bompas & Parr built a 51-seat table that keeps swapping diners' neighbours. Chapters The lead: Chanel shows Matthieu Blazy's pre-fall Métiers d'art collection in Rome Signal 1: A game review calls Grand Theft Auto VI the great Florida movie. Signal 2: Timothée Chalamet turned the Dune: Part Three premiere into a desert temple. Signal 3: AI coding apps Replit and Emergent are adding Google Ads. Signal 4: Bompas & Parr built a 51-seat table that keeps swapping diners' neighbours. The thread: The setting now sells the product
-> → [The Pattern, No. 263 · 4 December 2026](https://thepattern.media/editions/2026-12-04)
+> *Kengo Kuma opens a pyramidal bathhouse on Copenhagen's waterfront | No. 264* Kengo Kuma opens a pyramidal bathhouse on Copenhagen's waterfront. A swim in Copenhagen comes with culture attached. Stories 1. Kengo Kuma's pyramidal bathhouse opens with 10 pools on Copenhagen's Paper Island 2. Teenage boys are a growing fragrance buyer, says Jean Madar of perfume group Interparfums. 3. Los Angeles label Alo returns to Courchevel ski resort with a seasonal store. 4. Macchina, a café designed by Studio Ruei, displays cars like artworks. 5. Playful app Not Boring Camera wins Apple's iPhone App of the Year. Chapters The lead: Kengo Kuma's pyramidal bathhouse opens with 10 pools on Copenhagen's Paper Island Signal 1: Teenage boys are a growing fragrance buyer, says Jean Madar of perfume group Interparfums. Signal 2: Los Angeles label Alo returns to Courchevel ski resort with a seasonal store. Signal 3: Macchina, a café designed by Studio Ruei, displays cars like artworks. Signal 4: Playful app Not Boring Camera wins Apple's iPhone App of the Year. The thread: Pools, cafés and ski shops now double as hangouts
+> → [The Pattern, No. 264 · 7 December 2026](https://thepattern.media/editions/2026-12-07)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 7 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 8 December 2026**
 <!-- STAMP:END -->
