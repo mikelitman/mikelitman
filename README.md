@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Kengo Kuma opens a pyramidal bathhouse on Copenhagen's waterfront | No. 264* Kengo Kuma opens a pyramidal bathhouse on Copenhagen's waterfront. A swim in Copenhagen comes with culture attached. Stories 1. Kengo Kuma's pyramidal bathhouse opens with 10 pools on Copenhagen's Paper Island 2. Teenage boys are a growing fragrance buyer, says Jean Madar of perfume group Interparfums. 3. Los Angeles label Alo returns to Courchevel ski resort with a seasonal store. 4. Macchina, a café designed by Studio Ruei, displays cars like artworks. 5. Playful app Not Boring Camera wins Apple's iPhone App of the Year. Chapters The lead: Kengo Kuma's pyramidal bathhouse opens with 10 pools on Copenhagen's Paper Island Signal 1: Teenage boys are a growing fragrance buyer, says Jean Madar of perfume group Interparfums. Signal 2: Los Angeles label Alo returns to Courchevel ski resort with a seasonal store. Signal 3: Macchina, a café designed by Studio Ruei, displays cars like artworks. Signal 4: Playful app Not Boring Camera wins Apple's iPhone App of the Year. The thread: Pools, cafés and ski shops now double as hangouts
-> → [The Pattern, No. 264 · 7 December 2026](https://thepattern.media/editions/2026-12-07)
+> *The New York Times adds Letterboxd to its lifestyle products | No. 265* The New York Times adds Letterboxd to its lifestyle products. The New York Times Company is buying Letterboxd, the app where film fans log and review what they watch, for $330 million. Stories 1. The New York Times Company buys Letterboxd, the film diary app, for $330 million 2. The North Face and SKIMS release a third collection, a camouflage winter range. 3. Artist Christopher Joshua Benton's disco ball went viral at Miami art week. 4. Roscoe's, a Los Angeles chicken and waffles institution, shuts every location for now. 5. Jon Stewart again targeted Nvidia boss Jensen Huang on The Daily Show. Chapters The lead: The New York Times Company buys Letterboxd, the film diary app, for $330 million Signal 1: The North Face and SKIMS release a third collection, a camouflage winter range. Signal 2: Artist Christopher Joshua Benton's disco ball went viral at Miami art week. Signal 3: Roscoe's, a Los Angeles chicken and waffles institution, shuts every location for now. Signal 4: Jon Stewart again targeted Nvidia boss Jensen Huang on The Daily Show. The thread: Companies are building on fan bases that already exist
+> → [The Pattern, No. 265 · 8 December 2026](https://thepattern.media/editions/2026-12-08)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 8 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 9 December 2026**
 <!-- STAMP:END -->
