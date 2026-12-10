@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *The New York Times adds Letterboxd to its lifestyle products | No. 265* The New York Times adds Letterboxd to its lifestyle products. The New York Times Company is buying Letterboxd, the app where film fans log and review what they watch, for $330 million. Stories 1. The New York Times Company buys Letterboxd, the film diary app, for $330 million 2. The North Face and SKIMS release a third collection, a camouflage winter range. 3. Artist Christopher Joshua Benton's disco ball went viral at Miami art week. 4. Roscoe's, a Los Angeles chicken and waffles institution, shuts every location for now. 5. Jon Stewart again targeted Nvidia boss Jensen Huang on The Daily Show. Chapters The lead: The New York Times Company buys Letterboxd, the film diary app, for $330 million Signal 1: The North Face and SKIMS release a third collection, a camouflage winter range. Signal 2: Artist Christopher Joshua Benton's disco ball went viral at Miami art week. Signal 3: Roscoe's, a Los Angeles chicken and waffles institution, shuts every location for now. Signal 4: Jon Stewart again targeted Nvidia boss Jensen Huang on The Daily Show. The thread: Companies are building on fan bases that already exist
-> → [The Pattern, No. 265 · 8 December 2026](https://thepattern.media/editions/2026-12-08)
+> *Grand Theft Auto VI's in-game wardrobe sparks real-world fashion influence | No. 266* Grand Theft Auto VI's in-game wardrobe sparks real-world fashion influence. In the weeks since Grand Theft Auto VI launched, social media has filled with players posting outfits for its two protagonists, Jason and Lucia. Stories 1. Grand Theft Auto VI players style Jason and Lucia from hundreds of clothing items 2. Owners of select Samsung smart TVs can stream the same game without an Xbox. 3. A Vogue podcast weighs the wave of new female creative directors. 4. Michael Caine gets a Banksy tribute on a government wall off Whitehall. 5. House of Hackney wallpaper uses invisible toner that glows under ultraviolet light. Chapters The lead: Grand Theft Auto VI players style Jason and Lucia from hundreds of clothing items Signal 1: Owners of select Samsung smart TVs can stream the same game without an Xbox. Signal 2: A Vogue podcast weighs the wave of new female creative directors. Signal 3: Michael Caine gets a Banksy tribute on a government wall off Whitehall. Signal 4: House of Hackney wallpaper uses invisible toner that glows under ultraviolet light. The thread: GTA VI spills off the console into wardrobes and TVs
+> → [The Pattern, No. 266 · 9 December 2026](https://thepattern.media/editions/2026-12-09)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 9 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 10 December 2026**
 <!-- STAMP:END -->
