@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Grand Theft Auto VI's in-game wardrobe sparks real-world fashion influence | No. 266* Grand Theft Auto VI's in-game wardrobe sparks real-world fashion influence. In the weeks since Grand Theft Auto VI launched, social media has filled with players posting outfits for its two protagonists, Jason and Lucia. Stories 1. Grand Theft Auto VI players style Jason and Lucia from hundreds of clothing items 2. Owners of select Samsung smart TVs can stream the same game without an Xbox. 3. A Vogue podcast weighs the wave of new female creative directors. 4. Michael Caine gets a Banksy tribute on a government wall off Whitehall. 5. House of Hackney wallpaper uses invisible toner that glows under ultraviolet light. Chapters The lead: Grand Theft Auto VI players style Jason and Lucia from hundreds of clothing items Signal 1: Owners of select Samsung smart TVs can stream the same game without an Xbox. Signal 2: A Vogue podcast weighs the wave of new female creative directors. Signal 3: Michael Caine gets a Banksy tribute on a government wall off Whitehall. Signal 4: House of Hackney wallpaper uses invisible toner that glows under ultraviolet light. The thread: GTA VI spills off the console into wardrobes and TVs
-> → [The Pattern, No. 266 · 9 December 2026](https://thepattern.media/editions/2026-12-09)
+> *BEAMS PLUS opens its first permanent US store in Los Angeles | No. 267* BEAMS PLUS opens its first permanent US store in Los Angeles. A garage for hobbyists is the idea behind BEAMS PLUS's first permanent American shop, roughly 2,150 sq ft in Los Angeles' Arts District. Stories 1. BEAMS PLUS opens a 2,150 sq ft garage-style store in Los Angeles' Arts District 2. Lagos Life Game topped Nigeria's Google trending searches for 2026. 3. No new app needed: Meta puts its Muse assistant inside Messenger. 4. Baixiang redesigned its Good Soup noodle packs abroad to look unmistakably Chinese. 5. A fashion founder, a musical star and the Teletubbies get Sundance documentaries. Chapters The lead: BEAMS PLUS opens a 2,150 sq ft garage-style store in Los Angeles' Arts District Signal 1: Lagos Life Game topped Nigeria's Google trending searches for 2026. Signal 2: No new app needed: Meta puts its Muse assistant inside Messenger. Signal 3: Baixiang redesigned its Good Soup noodle packs abroad to look unmistakably Chinese. Signal 4: A fashion founder, a musical star and the Teletubbies get Sundance documentaries. The thread: Shops and games now built for lingering
+> → [The Pattern, No. 267 · 10 December 2026](https://thepattern.media/editions/2026-12-10)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 10 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 11 December 2026**
 <!-- STAMP:END -->
