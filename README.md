@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *BEAMS PLUS opens its first permanent US store in Los Angeles | No. 267* BEAMS PLUS opens its first permanent US store in Los Angeles. A garage for hobbyists is the idea behind BEAMS PLUS's first permanent American shop, roughly 2,150 sq ft in Los Angeles' Arts District. Stories 1. BEAMS PLUS opens a 2,150 sq ft garage-style store in Los Angeles' Arts District 2. Lagos Life Game topped Nigeria's Google trending searches for 2026. 3. No new app needed: Meta puts its Muse assistant inside Messenger. 4. Baixiang redesigned its Good Soup noodle packs abroad to look unmistakably Chinese. 5. A fashion founder, a musical star and the Teletubbies get Sundance documentaries. Chapters The lead: BEAMS PLUS opens a 2,150 sq ft garage-style store in Los Angeles' Arts District Signal 1: Lagos Life Game topped Nigeria's Google trending searches for 2026. Signal 2: No new app needed: Meta puts its Muse assistant inside Messenger. Signal 3: Baixiang redesigned its Good Soup noodle packs abroad to look unmistakably Chinese. Signal 4: A fashion founder, a musical star and the Teletubbies get Sundance documentaries. The thread: Shops and games now built for lingering
-> → [The Pattern, No. 267 · 10 December 2026](https://thepattern.media/editions/2026-12-10)
+> *Rare Beauty teams up with Lola Blankets on a limited-edition collab | No. 268* Rare Beauty teams up with Lola Blankets on a limited-edition collab. On Friday, Rare Beauty gave Lola Blankets an official endorsement with a limited-edition collab. Stories 1. Lola Blankets, the maker of $300 blankets, gets a limited-edition Rare Beauty collab 2. Bird-inspired makeup, adult sleepovers and physical media make Pinterest's 2027 trend list. 3. Chanel and Coach pick Fellini, a former model's café chain, for coffee. 4. Levi's and a Paris car label release skid-marked indigo heritage denim. 5. A design studio marked its Bowery move by bottling a New York sweet vermouth. Chapters The lead: Lola Blankets, the maker of $300 blankets, gets a limited-edition Rare Beauty collab Signal 1: Bird-inspired makeup, adult sleepovers and physical media make Pinterest's 2027 trend list. Signal 2: Chanel and Coach pick Fellini, a former model's café chain, for coffee. Signal 3: Levi's and a Paris car label release skid-marked indigo heritage denim. Signal 4: A design studio marked its Bowery move by bottling a New York sweet vermouth. The thread: Everyday comforts give people fresh ways to show their taste
+> → [The Pattern, No. 268 · 11 December 2026](https://thepattern.media/editions/2026-12-11)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 11 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 12 December 2026**
 <!-- STAMP:END -->
