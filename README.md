@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Rare Beauty teams up with Lola Blankets on a limited-edition collab | No. 268* Rare Beauty teams up with Lola Blankets on a limited-edition collab. On Friday, Rare Beauty gave Lola Blankets an official endorsement with a limited-edition collab. Stories 1. Lola Blankets, the maker of $300 blankets, gets a limited-edition Rare Beauty collab 2. Bird-inspired makeup, adult sleepovers and physical media make Pinterest's 2027 trend list. 3. Chanel and Coach pick Fellini, a former model's café chain, for coffee. 4. Levi's and a Paris car label release skid-marked indigo heritage denim. 5. A design studio marked its Bowery move by bottling a New York sweet vermouth. Chapters The lead: Lola Blankets, the maker of $300 blankets, gets a limited-edition Rare Beauty collab Signal 1: Bird-inspired makeup, adult sleepovers and physical media make Pinterest's 2027 trend list. Signal 2: Chanel and Coach pick Fellini, a former model's café chain, for coffee. Signal 3: Levi's and a Paris car label release skid-marked indigo heritage denim. Signal 4: A design studio marked its Bowery move by bottling a New York sweet vermouth. The thread: Everyday comforts give people fresh ways to show their taste
-> → [The Pattern, No. 268 · 11 December 2026](https://thepattern.media/editions/2026-12-11)
+> *Activision remakes The Simpsons: Hit & Run for four platforms | No. 269* Activision remakes The Simpsons: Hit & Run for four platforms. Activision and Beenox unveiled the remake at the 2026 Game Awards with a custom animated segment by the show's television team. Stories 1. Activision and Beenox are remaking The Simpsons: Hit & Run for next summer 2. Kristina Dam designs the branding and rooms of Jabr Chicken in Copenhagen 3. Hiwa takes its name from hiwa-iro, a traditional songbird-green Japanese colour 4. Tapstitch, which makes clothes only once ordered, raises $42 million from investors 5. Guggenheim Abu Dhabi's huge halls push artists to rethink scale and copying Chapters The lead: Activision and Beenox are remaking The Simpsons: Hit & Run for next summer Signal 1: Kristina Dam designs the branding and rooms of Jabr Chicken in Copenhagen Signal 2: Hiwa takes its name from hiwa-iro, a traditional songbird-green Japanese colour Signal 3: Tapstitch, which makes clothes only once ordered, raises $42 million from investors Signal 4: Guggenheim Abu Dhabi's huge halls push artists to rethink scale and copying The thread: Brands borrow the familiar to help them sell
+> → [The Pattern, No. 269 · 14 December 2026](https://thepattern.media/editions/2026-12-14)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 14 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 15 December 2026**
 <!-- STAMP:END -->
