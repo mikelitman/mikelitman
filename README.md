@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Christie's heads for $8.5 billion year, led by Newhouse and Gund collections | No. 270* Christie's heads for $8.5 billion year, led by Newhouse and Gund collections. Christie's, the auction house, expects to close 2026 with $8.5 billion in total sales, with the Newhouse and Gund collections leading the year. Stories 1. Christie's expects to close 2026 with $8.5 billion in total sales 2. An entry ticket to see Leonardo's Last Supper will cost €25, its operator says. 3. Ferragamo displays holiday gifts in a red glass pavilion by a rink. 4. Amazon Music turns Rosalía's sold-out tour finale into a Christmas Eve film. 5. Apple delays always-listening Apple Watch features after customer and community feedback. Chapters The lead: Christie's expects to close 2026 with $8.5 billion in total sales Signal 1: An entry ticket to see Leonardo's Last Supper will cost €25, its operator says. Signal 2: Ferragamo displays holiday gifts in a red glass pavilion by a rink. Signal 3: Amazon Music turns Rosalía's sold-out tour finale into a Christmas Eve film. Signal 4: Apple delays always-listening Apple Watch features after customer and community feedback. The thread: Big spending follows things that cannot be copied
-> → [The Pattern, No. 270 · 15 December 2026](https://thepattern.media/editions/2026-12-15)
+> *Aimé Leon Dore celebrates its first decade with a 504-page Assouline book | No. 271* Aimé Leon Dore celebrates its first decade with a 504-page Assouline book. A decade in, Aimé Leon Dore, the New York label founded by Teddy Santis, is putting its story between hard covers with Assouline. Stories 1. Aimé Leon Dore and Assouline publish a 504-page book on the label's first decade 2. Marvel dresses Doctor Doom with Adidas, Ray-Ban and Pandora before Avengers: Doomsday opens. 3. HubSpot bought the creator businesses Starter Story and Futurepedia. 4. Malaysian Imax screenings of Dune: Part Three open with a batik mural. 5. Silence Please made a speaker with furniture designer Harry Nuriev. Chapters The lead: Aimé Leon Dore and Assouline publish a 504-page book on the label's first decade Signal 1: Marvel dresses Doctor Doom with Adidas, Ray-Ban and Pandora before Avengers: Doomsday opens. Signal 2: HubSpot bought the creator businesses Starter Story and Futurepedia. Signal 3: Malaysian Imax screenings of Dune: Part Three open with a batik mural. Signal 4: Silence Please made a speaker with furniture designer Harry Nuriev. The thread: New customers arrive through partners people already trust
+> → [The Pattern, No. 271 · 16 December 2026](https://thepattern.media/editions/2026-12-16)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 16 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 17 December 2026**
 <!-- STAMP:END -->
