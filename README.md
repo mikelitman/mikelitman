@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Louis Vuitton brings OMA's Visionary Journeys exhibition to Hong Kong | No. 272* Louis Vuitton brings OMA's Visionary Journeys exhibition to Hong Kong. Louis Vuitton's Visionary Journeys exhibition opened to the public on 12 December at K11 MUSEA, a Hong Kong shopping centre. Stories 1. Louis Vuitton opens an OMA-designed Visionary Journeys exhibition at K11 MUSEA in Hong Kong 2. Black posters with Gucci's stripe have New York guessing about a Supreme collaboration. 3. Starbucks serves coffee in a 1908 grange hall where grunge bands once played. 4. British Fashion Council and King's Foundation open a free studio for six designers. 5. UK police will scan West End faces against a list of wanted criminals. Chapters The lead: Louis Vuitton opens an OMA-designed Visionary Journeys exhibition at K11 MUSEA in Hong Kong Signal 1: Black posters with Gucci's stripe have New York guessing about a Supreme collaboration. Signal 2: Starbucks serves coffee in a 1908 grange hall where grunge bands once played. Signal 3: British Fashion Council and King's Foundation open a free studio for six designers. Signal 4: UK police will scan West End faces against a list of wanted criminals. The thread: Real places now tell brand stories
-> → [The Pattern, No. 272 · 17 December 2026](https://thepattern.media/editions/2026-12-17)
+> *Saint Laurent releases a suede Polaroid SX-70 camera in beige and khaki | No. 273* Saint Laurent releases a suede Polaroid SX-70 camera in beige and khaki. Saint Laurent has put a Polaroid SX-70 instant camera on its website with no campaign or announcement. Stories 1. Saint Laurent lists its third Polaroid SX-70 camera, wrapped in suede, with no campaign 2. Tokyo's NEIGHBORHOOD brings in Hollywood Trading Company for two motorcycle-style stud belts. 3. Nike's bright spot came from merch for the new Grand Theft Auto game. 4. Alibaba's AI video model, HappyWan, pushed it past its revenue goal early. 5. Over a dozen Australian retailers blame data leaks on a Yotpo hack. Chapters The lead: Saint Laurent lists its third Polaroid SX-70 camera, wrapped in suede, with no campaign Signal 1: Tokyo's NEIGHBORHOOD brings in Hollywood Trading Company for two motorcycle-style stud belts. Signal 2: Nike's bright spot came from merch for the new Grand Theft Auto game. Signal 3: Alibaba's AI video model, HappyWan, pushed it past its revenue goal early. Signal 4: Over a dozen Australian retailers blame data leaks on a Yotpo hack. The thread: Fashion labels recruit specialist makers to refresh classic designs
+> → [The Pattern, No. 273 · 18 December 2026](https://thepattern.media/editions/2026-12-18)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 18 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 19 December 2026**
 <!-- STAMP:END -->
