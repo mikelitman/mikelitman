@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Saint Laurent releases a suede Polaroid SX-70 camera in beige and khaki | No. 273* Saint Laurent releases a suede Polaroid SX-70 camera in beige and khaki. Saint Laurent has put a Polaroid SX-70 instant camera on its website with no campaign or announcement. Stories 1. Saint Laurent lists its third Polaroid SX-70 camera, wrapped in suede, with no campaign 2. Tokyo's NEIGHBORHOOD brings in Hollywood Trading Company for two motorcycle-style stud belts. 3. Nike's bright spot came from merch for the new Grand Theft Auto game. 4. Alibaba's AI video model, HappyWan, pushed it past its revenue goal early. 5. Over a dozen Australian retailers blame data leaks on a Yotpo hack. Chapters The lead: Saint Laurent lists its third Polaroid SX-70 camera, wrapped in suede, with no campaign Signal 1: Tokyo's NEIGHBORHOOD brings in Hollywood Trading Company for two motorcycle-style stud belts. Signal 2: Nike's bright spot came from merch for the new Grand Theft Auto game. Signal 3: Alibaba's AI video model, HappyWan, pushed it past its revenue goal early. Signal 4: Over a dozen Australian retailers blame data leaks on a Yotpo hack. The thread: Fashion labels recruit specialist makers to refresh classic designs
-> → [The Pattern, No. 273 · 18 December 2026](https://thepattern.media/editions/2026-12-18)
+> *LEGO opens its Billund archive to London's Design Museum | No. 274* LEGO opens its Billund archive to London's Design Museum. The LEGO Group is opening its Billund archive for The LEGO Exhibition: Building Worlds, at London's Design Museum from 31 May 2027. Stories 1. LEGO's Building Worlds show opens at London's Design Museum on 31 May 2027 2. Gallery HBX sets archival Margiela Artisanal pieces beside new womenswear in Hong Kong. 3. For 2027, IKEA forecasts vintage furniture, keepsakes and clashing patterns at home. 4. In Finland, a Moomin Museum show studies why people collect Moomin mugs. 5. Saturday Night Live's new cast member began by mocking gentrification on TikTok. Chapters The lead: LEGO's Building Worlds show opens at London's Design Museum on 31 May 2027 Signal 1: Gallery HBX sets archival Margiela Artisanal pieces beside new womenswear in Hong Kong. Signal 2: For 2027, IKEA forecasts vintage furniture, keepsakes and clashing patterns at home. Signal 3: In Finland, a Moomin Museum show studies why people collect Moomin mugs. Signal 4: Saturday Night Live's new cast member began by mocking gentrification on TikTok. The thread: Archives and keepsakes are setting the taste for 2027
+> → [The Pattern, No. 274 · 21 December 2026](https://thepattern.media/editions/2026-12-21)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 21 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 22 December 2026**
 <!-- STAMP:END -->
