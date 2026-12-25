@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Disney opens Avengers: Doomsday's post-credit scene to every cinema audience | No. 275* Disney opens Avengers: Doomsday's post-credit scene to every cinema audience. Disney has added the Avengers: Doomsday post-credit scene to every screening of the Marvel film. Stories 1. Disney adds the Doomsday post-credit scene to all screenings after Infinity Vision exclusivity 2. Kering's chief executive reportedly blamed 'depressed' Gucci staff for its stalled turnaround. 3. Apple Music teased Jay-Z's Super Bowl halftime show during ESPN's Monday Night Football. 4. Montréal's open-air park theatre, shut since 2014, has been redeveloped by Lemay. 5. Skate label Palace and Oakley release a mountain collection in custom camouflage. Chapters The lead: Disney adds the Doomsday post-credit scene to all screenings after Infinity Vision exclusivity Signal 1: Kering's chief executive reportedly blamed 'depressed' Gucci staff for its stalled turnaround. Signal 2: Apple Music teased Jay-Z's Super Bowl halftime show during ESPN's Monday Night Football. Signal 3: Montréal's open-air park theatre, shut since 2014, has been redeveloped by Lemay. Signal 4: Skate label Palace and Oakley release a mountain collection in custom camouflage. The thread: Exclusivity only works when fans can reach it
-> → [The Pattern, No. 275 · 22 December 2026](https://thepattern.media/editions/2026-12-22)
+> *LTK data shows the post-Christmas week rivalling Black Friday for brands | No. 277* LTK data shows the post-Christmas week rivalling Black Friday for brands. The days between Christmas and New Year's Eve have become a sales season of their own, which some brands call their "Q5". Stories 1. LTK finds the week after Christmas rivals Black Friday for holiday sales 2. Tesla delivers its first Cybercab robotaxi to a private owner, in Austin. 3. Britain's top house prize goes to a home built from its own soil. 4. Fondazione Prada in Milan will open a career survey of Cindy Sherman. 5. All five Twilight Saga films are scheduled for cinema release in China. Chapters The lead: LTK finds the week after Christmas rivals Black Friday for holiday sales Signal 1: Tesla delivers its first Cybercab robotaxi to a private owner, in Austin. Signal 2: Britain's top house prize goes to a home built from its own soil. Signal 3: Fondazione Prada in Milan will open a career survey of Cindy Sherman. Signal 4: All five Twilight Saga films are scheduled for cinema release in China. The thread: Sales keep coming long after the peak
+> → [The Pattern, No. 277 · 24 December 2026](https://thepattern.media/editions/2026-12-24)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 24 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 25 December 2026**
 <!-- STAMP:END -->
