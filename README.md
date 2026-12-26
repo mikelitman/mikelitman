@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *LTK data shows the post-Christmas week rivalling Black Friday for brands | No. 277* LTK data shows the post-Christmas week rivalling Black Friday for brands. The days between Christmas and New Year's Eve have become a sales season of their own, which some brands call their "Q5". Stories 1. LTK finds the week after Christmas rivals Black Friday for holiday sales 2. Tesla delivers its first Cybercab robotaxi to a private owner, in Austin. 3. Britain's top house prize goes to a home built from its own soil. 4. Fondazione Prada in Milan will open a career survey of Cindy Sherman. 5. All five Twilight Saga films are scheduled for cinema release in China. Chapters The lead: LTK finds the week after Christmas rivals Black Friday for holiday sales Signal 1: Tesla delivers its first Cybercab robotaxi to a private owner, in Austin. Signal 2: Britain's top house prize goes to a home built from its own soil. Signal 3: Fondazione Prada in Milan will open a career survey of Cindy Sherman. Signal 4: All five Twilight Saga films are scheduled for cinema release in China. The thread: Sales keep coming long after the peak
-> → [The Pattern, No. 277 · 24 December 2026](https://thepattern.media/editions/2026-12-24)
+> *HBO Max dresses its whole app in Harry Potter for the premiere | No. 278* HBO Max dresses its whole app in Harry Potter for the premiere. HBO Max has given its app a Harry Potter takeover ahead of HBO's $200 million adaptation. Stories 1. HBO Max gives its app a Harry Potter takeover across 130 territories 2. Supreme's Kodak Super 8 camera is reportedly priced at $6,998. 3. adidas made a Dune boot only for Timothée Chalamet, not for shops. 4. Netflix's Emily in Paris opens its sixth and final season in Greece. 5. NoMad's first Singapore hotel sells itself to lifestyle travellers through art-filled interiors. Chapters The lead: HBO Max gives its app a Harry Potter takeover across 130 territories Signal 1: Supreme's Kodak Super 8 camera is reportedly priced at $6,998. Signal 2: adidas made a Dune boot only for Timothée Chalamet, not for shops. Signal 3: Netflix's Emily in Paris opens its sixth and final season in Greece. Signal 4: NoMad's first Singapore hotel sells itself to lifestyle travellers through art-filled interiors. The thread: The story now shapes the product
+> → [The Pattern, No. 278 · 25 December 2026](https://thepattern.media/editions/2026-12-25)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 25 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 26 December 2026**
 <!-- STAMP:END -->
