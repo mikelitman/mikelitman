@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *HBO Max dresses its whole app in Harry Potter for the premiere | No. 278* HBO Max dresses its whole app in Harry Potter for the premiere. HBO Max has given its app a Harry Potter takeover ahead of HBO's $200 million adaptation. Stories 1. HBO Max gives its app a Harry Potter takeover across 130 territories 2. Supreme's Kodak Super 8 camera is reportedly priced at $6,998. 3. adidas made a Dune boot only for Timothée Chalamet, not for shops. 4. Netflix's Emily in Paris opens its sixth and final season in Greece. 5. NoMad's first Singapore hotel sells itself to lifestyle travellers through art-filled interiors. Chapters The lead: HBO Max gives its app a Harry Potter takeover across 130 territories Signal 1: Supreme's Kodak Super 8 camera is reportedly priced at $6,998. Signal 2: adidas made a Dune boot only for Timothée Chalamet, not for shops. Signal 3: Netflix's Emily in Paris opens its sixth and final season in Greece. Signal 4: NoMad's first Singapore hotel sells itself to lifestyle travellers through art-filled interiors. The thread: The story now shapes the product
-> → [The Pattern, No. 278 · 25 December 2026](https://thepattern.media/editions/2026-12-25)
+> *Viktor&Rolf's surreal couture gets a major Paris museum retrospective | No. 279* Viktor&Rolf's surreal couture gets a major Paris museum retrospective. The Musée des Arts Décoratifs in Paris presents a major retrospective of Viktor&Rolf, the Dutch couture duo. Stories 1. Musée des Arts Décoratifs shows 30 years of Viktor&Rolf couture in Paris 2. London studio Heirloom designed Ardan, a playful workplace robot 'you'll want to hug'. 3. LVMH bought Chez l'Ami Louis, a century-old Paris bistro, and changed nothing. 4. Walmart added over 100 beauty brands in a year, including Medicube. 5. Crunchyroll, Netflix, Hulu and Disney+ will stream One-Punch Man the day Japan does. Chapters The lead: Musée des Arts Décoratifs shows 30 years of Viktor&Rolf couture in Paris Signal 1: London studio Heirloom designed Ardan, a playful workplace robot 'you'll want to hug'. Signal 2: LVMH bought Chez l'Ami Louis, a century-old Paris bistro, and changed nothing. Signal 3: Walmart added over 100 beauty brands in a year, including Medicube. Signal 4: Crunchyroll, Netflix, Hulu and Disney+ will stream One-Punch Man the day Japan does. The thread: Whimsy makes strange ideas easier to love.
+> → [The Pattern, No. 279 · 28 December 2026](https://thepattern.media/editions/2026-12-28)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 28 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 29 December 2026**
 <!-- STAMP:END -->
