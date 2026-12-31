@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *HBO's Harry Potter series sets a viewing record for HBO Max | No. 280* HBO's Harry Potter series sets a viewing record for HBO Max. HBO's new Harry Potter and the Philosopher's Stone premiered on Christmas Day after strong reviews. Stories 1. HBO's Harry Potter series reaches 46.8 million global viewers in three days 2. Netflix takes on The Corrections, a Franzen novel HBO has already tried once. 3. Salomon and a Japanese retailer rework a mountain trainer for wet city streets. 4. Schumacher's one-off yellow Bugatti, restored after flood damage, heads to auction in Paris. 5. CONEA shapes its deodorants to sit in the palm, making touch the appeal. Chapters The lead: HBO's Harry Potter series reaches 46.8 million global viewers in three days Signal 1: Netflix takes on The Corrections, a Franzen novel HBO has already tried once. Signal 2: Salomon and a Japanese retailer rework a mountain trainer for wet city streets. Signal 3: Schumacher's one-off yellow Bugatti, restored after flood damage, heads to auction in Paris. Signal 4: CONEA shapes its deodorants to sit in the palm, making touch the appeal. The thread: Stories people already know do the heavy selling.
-> → [The Pattern, No. 280 · 29 December 2026](https://thepattern.media/editions/2026-12-29)
+> *Isabel Marant takes back creative direction of her Paris label | No. 281* Isabel Marant takes back creative direction of her Paris label. The Paris house announced on 29 December that artistic director Kim Bekker is stepping down, leaving Isabel Marant to oversee both the design of the collections and the creative direction. Stories 1. Isabel Marant leads design at her Paris house again after Kim Bekker steps down 2. Luxury's reliance on a few huge spenders gets questioned from the very top. 3. Vogue editors are hunting Phoebe Philo's Céline second-hand for 2027. 4. Marvel's original Doctor Doom asks fans to petition for his shelved film. 5. XPeng's founder expects humanoid robots to beat its cars on profit. Chapters The lead: Isabel Marant leads design at her Paris house again after Kim Bekker steps down Signal 1: Luxury's reliance on a few huge spenders gets questioned from the very top. Signal 2: Vogue editors are hunting Phoebe Philo's Céline second-hand for 2027. Signal 3: Marvel's original Doctor Doom asks fans to petition for his shelved film. Signal 4: XPeng's founder expects humanoid robots to beat its cars on profit. The thread: Originals are stepping back into the spotlight.
+> → [The Pattern, No. 281 · 30 December 2026](https://thepattern.media/editions/2026-12-30)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 30 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 31 December 2026**
 <!-- STAMP:END -->
