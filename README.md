@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Isabel Marant takes back creative direction of her Paris label | No. 281* Isabel Marant takes back creative direction of her Paris label. The Paris house announced on 29 December that artistic director Kim Bekker is stepping down, leaving Isabel Marant to oversee both the design of the collections and the creative direction. Stories 1. Isabel Marant leads design at her Paris house again after Kim Bekker steps down 2. Luxury's reliance on a few huge spenders gets questioned from the very top. 3. Vogue editors are hunting Phoebe Philo's Céline second-hand for 2027. 4. Marvel's original Doctor Doom asks fans to petition for his shelved film. 5. XPeng's founder expects humanoid robots to beat its cars on profit. Chapters The lead: Isabel Marant leads design at her Paris house again after Kim Bekker steps down Signal 1: Luxury's reliance on a few huge spenders gets questioned from the very top. Signal 2: Vogue editors are hunting Phoebe Philo's Céline second-hand for 2027. Signal 3: Marvel's original Doctor Doom asks fans to petition for his shelved film. Signal 4: XPeng's founder expects humanoid robots to beat its cars on profit. The thread: Originals are stepping back into the spotlight.
-> → [The Pattern, No. 281 · 30 December 2026](https://thepattern.media/editions/2026-12-30)
+> *Netflix brings China's We Live in Nanjing worldwide on premiere day | No. 282* Netflix brings China's We Live in Nanjing worldwide on premiere day. A 12-part Chinese sci-fi drama, We Live in Nanjing, went worldwide on Netflix on 31 December. Stories 1. Netflix launches Chinese sci-fi drama We Live in Nanjing worldwide on its Youku premiere day 2. Acne Studios marks Lunar New Year with Sweden's straw Yule goat. 3. Carhartt WIP drops a paint-splattered, Japan-only Ravon Jacket for Japan's New Year sales. 4. Mozilla's Firefox gained over 8 million users from EU browser choice screens. 5. New print titles WYouth and Cuqui champion analogue content for teens. Chapters The lead: Netflix launches Chinese sci-fi drama We Live in Nanjing worldwide on its Youku premiere day Signal 1: Acne Studios marks Lunar New Year with Sweden's straw Yule goat. Signal 2: Carhartt WIP drops a paint-splattered, Japan-only Ravon Jacket for Japan's New Year sales. Signal 3: Mozilla's Firefox gained over 8 million users from EU browser choice screens. Signal 4: New print titles WYouth and Cuqui champion analogue content for teens. The thread: Calendar dates in Asia now decide brands' releases
+> → [The Pattern, No. 282 · 31 December 2026](https://thepattern.media/editions/2026-12-31)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 31 December 2026**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 1 January 2027**
 <!-- STAMP:END -->
