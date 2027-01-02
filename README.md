@@ -17,8 +17,8 @@ I'm a **non-coder who builds**. After 15+ years in strategy and emerging tech (G
 
 <!-- PATTERN:START -->
 > 📡 **Today's culture signal** · Pulse ?/100
-> *Netflix brings China's We Live in Nanjing worldwide on premiere day | No. 282* Netflix brings China's We Live in Nanjing worldwide on premiere day. A 12-part Chinese sci-fi drama, We Live in Nanjing, went worldwide on Netflix on 31 December. Stories 1. Netflix launches Chinese sci-fi drama We Live in Nanjing worldwide on its Youku premiere day 2. Acne Studios marks Lunar New Year with Sweden's straw Yule goat. 3. Carhartt WIP drops a paint-splattered, Japan-only Ravon Jacket for Japan's New Year sales. 4. Mozilla's Firefox gained over 8 million users from EU browser choice screens. 5. New print titles WYouth and Cuqui champion analogue content for teens. Chapters The lead: Netflix launches Chinese sci-fi drama We Live in Nanjing worldwide on its Youku premiere day Signal 1: Acne Studios marks Lunar New Year with Sweden's straw Yule goat. Signal 2: Carhartt WIP drops a paint-splattered, Japan-only Ravon Jacket for Japan's New Year sales. Signal 3: Mozilla's Firefox gained over 8 million users from EU browser choice screens. Signal 4: New print titles WYouth and Cuqui champion analogue content for teens. The thread: Calendar dates in Asia now decide brands' releases
-> → [The Pattern, No. 282 · 31 December 2026](https://thepattern.media/editions/2026-12-31)
+> *A24 buys LA's Los Feliz Theatre and plans a 2027 reopening | No. 283* A24 buys LA's Los Feliz Theatre and plans a 2027 reopening. In Los Angeles, A24 has bought the Los Feliz 3 Theatre, which will close for renovations and reopen in 2027. Stories 1. A24 buys the Los Feliz Theatre in Los Angeles, reopening in 2027 2. In Paris, Adoptez un banc tests sponsorship as a way to share public space. 3. Moabiter Stadtgarten puts park, art and allotments on an old freight yard. 4. BAPE took its streetwear creed into motorsport, music and basketball in 2026. 5. Apple's repeatedly delayed Siri AI lands on a running list of AI disappointments. Chapters The lead: A24 buys the Los Feliz Theatre in Los Angeles, reopening in 2027 Signal 1: In Paris, Adoptez un banc tests sponsorship as a way to share public space. Signal 2: Moabiter Stadtgarten puts park, art and allotments on an old freight yard. Signal 3: BAPE took its streetwear creed into motorsport, music and basketball in 2026. Signal 4: Apple's repeatedly delayed Siri AI lands on a running list of AI disappointments. The thread: Shared neighbourhood spaces are finding new guardians
+> → [The Pattern, No. 283 · 1 January 2027](https://thepattern.media/editions/2027-01-01)
 <!-- PATTERN:END -->
 
 ---
@@ -108,5 +108,5 @@ I open-source the frameworks behind the work. The [**Taste OS** scoring spec](ht
 ---
 
 <!-- STAMP:START -->
-🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 1 January 2027**
+🤖 *This profile maintains itself. Every morning a GitHub Action pulls the live brief from The Pattern, refreshes each project's numbers, and lists my latest writing, then commits the change. Built and run by an agent. That's the whole point.* · **Last refresh: 2 January 2027**
 <!-- STAMP:END -->
